@@ -1,0 +1,399 @@
+[ids]
+
+*
+# To terminate:
+# *<backspace>+<escape>+<enter>*
+[aliases]
+
+#include realign 
+[main]
+
+capslock = overload(capslock, esc)
+esc+f1 = toggle(prime)
+
+[prime]
+
+; = overload(arrowlayer, ;)
+d = overload(dlayer, d, 1000)
+tab = overload(tablayer, tab)
+rightcontrol = layer(arrowlayer)
+
+################### right hand  ################
+#TODO : put this in an include file 
+       del = 
+    equals = y
+         ] = h
+         ' = b
+rightshift =
+      left = layer(arrowlayer)
+#
+     home = backspace
+backspace = u
+        \ = j
+    enter = n
+       up = layer(numhomelayer)
+     down = leftshift 
+#
+ pageup = backspace
+numlock = i
+    kp7 = k
+    kp4 = m
+    kp1 = 
+  right = tablayer 
+#
+pagedown = del 
+pagedown = delete
+kpslash = o
+    kp8 = l
+   kp5 = b
+    kp2 =  
+    kp0 = esc
+#
+kpasterisk = p 
+  kp9 = t
+  kp6 = y
+  kp3 = 
+kpdot = 
+#
+kpminus = 
+kpplus = layer(numhomelayer)
+#TODO v
+kpenter = rightcontrol 
+### Cords ###
+# symbols
+`+s = S-`
+1+s = S-1
+2+s = S-2
+3+s = S-3
+4+s = S-4
+5+s = S-5
+6+s = S-6
+7+s = S-7
+8+s = S-8
+9+s = S-9
+0+s = S-0
+-+s = S--
+=+s = S-=
+[+s = S-[
+]+s = S-]
+\+s = S-\
+;+s = S-;
+'+s = S-'
+,+s = S-,
+.+s = S-.
+/+s = S-/
+#lowercase sym
+`+d = `
+-+d = -
+=+d = =
+[+d = [
+]+d = ]
+;+d = ;
+'+d = '
+,+d = ,
+.+d = .
+/+d = /
+ 
+# left
+
+enter+kp9 = macro(][p)
+
+d+] = backspace 
+d+s = backspace
+numlock+backspace = backspace
+
+d+kp8 = delete 
+w+s = backspace
+
+  e+k = esc
+e+kp7 = esc
+  f+s = esc
+w+e+f = esc
+a+e+f = esc
+r+e+w = esc
+
+  e+v = =
+  q+e = = 
+f+e+q = = 
+
+
+s+d+f+g = end+right+enter
+  s + v = -
+  d+v = / 
+  a+v = +
+a+s+v = *
+d+a+v = +
+  v+c = :
+s+c+v = ;
+w+q = '
+l+y+kp/+kp9 = '
+q+w+e = "
+w+e+numlock+kd/ = "
+# bug on home row enter
+kp4+enter = enter
+a+d+s+f = enter
+m+v = %
+
+\+kp7+q = !
+#kjw
+\+kp7+w = @
+#kje
+\+kp7+e = S-3
+#kjr
+\+kp7+r = $
+\+kp7+t = %
+\+kp7+g = ^
+\+kp7+f = &
+\+kp7+d = *
+\+kp7+s = (
+\+kp7+a = )
+
+j+k = left
+l+; = right
+k+l = down
+o+i = up
+
+j+f = left
+l+f = right
+k+f = down
+f+i = up
+
+
+a+z =
+z+x =
+s+x =
+d+c = 
+f+v =
+
+kp7+\ = p 
+
+ioio
+
+\+numlock = leftmouse
+kpslash+numlock = backspace
+skp7+kp8 = backspace
+kp9+kp8 = p
+#  kp7+kp8 = rightmouse
+\+kp7+kp8 = middlemouse
+
+
+
+
+
+[capslock:C]
+
+#################################### 
+[global]
+#overload_tap_timeout = 300 
+
+#####################################
+
+[numhomelayer]
+
+capslock = 0
+a = 1
+s = 2
+d = 3
+f = 4
+g = 5
+
+] = 6
+\ = 7
+kp7 = 8
+kp8 = 9
+kp9 = 0
+[arrowlayer]
+
+#.a.
+esc
+`
+tab = overload(tablayer, tab)
+capslock = overload(capslock, esc)
+leftshift
+control#.b.
+q
+a = scrollup
+z = scrolldown 
+win
+#.c.
+w
+s
+x
+alt
+#.d.
+e
+d
+c
+space
+#.e.
+r
+f
+v
+#.f.
+tgb
+#.g.
+yhn
+#.h.
+ujm
+j = left
+#.i.
+i = up
+k = down
+,
+#.j.
+o
+l = right
+.
+#.k.
+p;/
+#.l.
+['
+rightcontrol =
+#.m.
+    equals = 
+         ] = left
+         ' = enter
+rightshift = esc
+      left =                  
+#.n.
+backspace = home
+        \ = down
+    enter = enter
+       up = leftmouse 
+     down = leftshift
+#.o.
+numlock = backspace
+  kp7 = up
+  kp4 = 
+  kp1 =
+right = middlemouse
+#.p.
+kpslash = end
+    kp8 = right
+    kp5 = 
+    kp2 = rightmouse  
+    kp0 = esc
+#.q.
+  kp9 = 
+  kp6 = 
+  kp3 =     
+kpdot =
+#.r.
+kpplus =
+kpenter = 
+up = esc
+
+#left hand
+e = macro(up up up up up)
+s = macro(left left left left left)
+d = macro(down down down down down)
+f = macro(right right right right right)
+
+kpplus = scrollup
+kpenter = scrolldown
+
+####################################
+[symbol] 
+#.b
+q = '
+a = <
+z = /
+#.b
+w = {
+s = (
+x = [
+#.b
+e
+d
+c = &
+#.b
+r = }
+f = )
+v = ]
+#.b
+t = "
+g = >
+b = \
+#.rest
+kpenter = /
+kp2 = . 
+kp1 = , 
+## consider ~`"'
+##   
+####################################
+[rightlayer] 
+#TODO Revise me to match pc & match colunner format
+####################################
+kpslash = /
+# Left hand symbols
+# row
+q = !
+w = @
+e = S-3
+r = $
+t = %
+#row2
+g = ^
+f = &
+d = *
+s = )
+a = (
+#row3
+z = -
+x = +
+c = =
+v = enter
+b = + 
+n = -
+#row4
+space = _
+
+# Right hand symbols 
+space = _
+up = .
+kp1= <
+kp2= >
+kp3= ?
+enter= ;
+kp4= :
+kp5= '
+kp6= "
+
+\ = \ 
+kp7= (
+kp8= )
+kp9= =
+kp0= .
+
+kpplus = +
+kpminus = -
+kpastrisk = *
+
+######################################
+[tablayer]
+######################################
+q = C-A-left
+w = C-A-right
+#r = C-tab
+#d = S-tab
+#f = tab
+#s = C-pagedown
+#w = C-pageup
+capslock = capslock
+\ = \ 
+kp1 = kp1
+kp2 = kp2
+kp3 = kp3
+kp4 = kp4
+kp5 = kp5
+kp6 = kp6
+kp7 = kp7
+kp8 = kp8
+kp9 = kp9
+kp0 = kp0
+
+kpplus = +
+kpminus = -
+
+############################
+[scratchpaper]
